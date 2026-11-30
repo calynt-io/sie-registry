@@ -1,0 +1,54 @@
+name: Controle du registre
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: controle-registre-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Recuperer le code
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          fetch-depth: 1
+
+      - name: Coherence de registry.json et de REGISTRY.md
+        run: |
+          python3 - <<'PY'
+          import json, re, sys
+          try:
+              d = json.load(open("registry.json", encoding="utf-8"))
+          except Exception as e:
+              sys.exit(f"ERREUR : registry.json n'est pas un JSON valide : {e}")
+          n = len(d["models"])
+          if d.get("model_count") != n:
+              sys.exit(f"ERREUR : model_count={d.get('model_count')} mais models contient {n} entrees")
+          m = re.search(r"\*\*Total : (\d+) mod", open("REGISTRY.md", encoding="utf-8").read())
+          if not m:
+              sys.exit("ERREUR : ligne 'Total : N modeles' introuvable dans REGISTRY.md")
+          if int(m.group(1)) != n:
+              sys.exit(f"ERREUR : REGISTRY.md annonce {m.group(1)} modeles, registry.json en contient {n}")
+          print(f"OK : {n} modeles, registry.json et REGISTRY.md concordent")
+          PY
+
+      - name: Fraicheur du dernier commit de main (moins de 36 h)
+        if: github.event_name != 'pull_request'
+        run: |
+          t=$(git log -1 --format=%ct)
+          age=$(( ( $(date +%s) - t ) / 3600 ))
+          if [ "$age" -ge 36 ]; then
+            echo "::error::Dernier commit de main vieux de ${age} h (limite 36 h) : le miroir quotidien ne pousse plus."
+            exit 1
+          fi
+          echo "OK : dernier commit il y a ${age} h"
