@@ -28,3 +28,6 @@ Depot public de transparence et d'antériorité du Sports Intelligence Engine (C
 ## Ce qui n'est jamais publié
 Les champs `label`, `notes`, `retired_at`, `replaced_by`, tout paramètre de moteur, résultat d'ablation ou de test, toute donnée privée. Les lignes de test sont exclues. Le générateur applique une liste noire de motifs sur chaque champ descriptif et refuse de publier si l'un d'eux en contient un.
 - Contrôle : le workflow `controle-registre` de ce dépôt vérifie chaque jour que `registry.json` est valide, que son nombre de modèles concorde avec `REGISTRY.md` et que `main` a moins de 36 h.
+
+## Licence
+Tous droits réservés (voir [LICENSE](LICENSE)). Ce dépôt est public pour consultation et vérification ; aucune utilisation, copie, modification ni redistribution n’est autorisée sans accord écrit de Calynt.
