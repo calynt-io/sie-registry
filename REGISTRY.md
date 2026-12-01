@@ -1,13 +1,13 @@
 # REGISTRY — Sports Intelligence Engine (miroir public)
 
-> ⚠️ **Miroir généré automatiquement depuis Supabase `model_registry` le 2026-11-30T13:32:23.292803+00:00.**
+> ⚠️ **Miroir généré automatiquement depuis Supabase `model_registry` le 2026-12-01T09:59:21.210563+00:00.**
 > La production **ne lit jamais ce fichier** — `export_predictions_public.py`
 > interroge la table Supabase **en direct** (`is_champion = true`). Ce document
 > est publié pour la **transparence du lecteur**, régénéré par `generer_registry_public.py`.
 >
 > 🔒 **Version publique** : les champs `label`/`notes` (détail de paramétrage, ablations) sont volontairement retirés.
 
-**Total : 384 modèles enregistrés** — 236 champion(s) désigné(s), 148 challenger(s).
+**Total : 395 modèles enregistrés** — 247 champion(s) désigné(s), 148 challenger(s).
 
 > ℹ️ **Renommage CdM→International (24/07/2026).** 19 clés `historique` (préfixe `-wc-`, sous lesquelles vivent les prédictions en base) sont appariées 1-pour-1 à 19 clés `canonique` (préfixe `-intl-`, identité post-renommage) via la table `models`. **Les deux sont porteuses** — aucune n'est un doublon supprimable. `autonome` = hors renommage (clubs, PL).
 
@@ -259,6 +259,18 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-bielorussie-premier-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## bolivie-primera-division (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-bolivie-primera-division` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## botola-2 (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-botola-2` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## botola-pro (2)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -309,6 +321,18 @@
 | `projection-classement-recette-v1-bundesliga-2` | Projection de classement | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v1-bundesliga-2` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-bundesliga-2` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## campeonato-de-portugal-prio-group-a (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-campeonato-de-portugal-prio-group-a` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## campeonato-de-portugal-prio-group-d (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-campeonato-de-portugal-prio-group-d` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## campionato (2)
 
@@ -598,6 +622,12 @@
 | `recette-generique-v1-first-nl` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 | `recette-generique-v2-c1-first-nl` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 
+## fkf-premier-league (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-fkf-premier-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## fnl (2)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -808,6 +838,12 @@
 | `recette-generique-v1-league-two` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-league-two` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## liban-premier-league (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-liban-premier-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## liga-de-expansion-mx (2)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -833,6 +869,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-liga-mx` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-liga-mx` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## liga-mx-femenil (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-liga-mx-femenil` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## liga-panamena-de-futbol (1)
 
@@ -936,6 +978,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-meistriliiga` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## moldavie-super-liga (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-moldavie-super-liga` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## montenegro-first-league (2)
 
@@ -1078,6 +1126,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-pays-de-galles-premier-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## perou-primera-division (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-perou-primera-division` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## perou-segunda-division (2)
 
@@ -1228,11 +1282,23 @@
 | `recette-generique-v1-segunda-division` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-segunda-division` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## segunda-division-rfef-group-1 (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-segunda-division-rfef-group-1` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## segunda-division-rfef-group-2 (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-segunda-division-rfef-group-2` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## segunda-division-rfef-group-3 (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-segunda-division-rfef-group-3` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## segunda-division-rfef-group-5 (1)
 

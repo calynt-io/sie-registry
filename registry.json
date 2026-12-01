@@ -2,9 +2,9 @@
   "_avertissement": "MIROIR PUBLIC généré automatiquement depuis Supabase (table model_registry). La production NE lit JAMAIS ce fichier : export_predictions_public.py interroge Supabase en direct (is_champion=true) à chaque exécution. Ce fichier est publié pour la transparence du lecteur. Régénérer : python3 generer_registry_public.py. key_role : 'historique' (préfixe -wc-, sous lequel vivent les prédictions) et 'canonique' (préfixe -intl-, identité post-renommage du 24/07/2026) sont des PAIRES appariées via la table models — les deux sont porteuses, aucune n'est un doublon supprimable ; 'autonome' = pas concerné par le renommage (clubs, PL). VERSION PUBLIQUE : champs label/notes retirés (aucun détail de paramétrage ni d'ablation exposé) ; champs descriptifs génériques famille, type, date_gel, description (gabarit fixe, sans paramètre ni résultat).",
   "source_of_truth": "Supabase.model_registry (is_champion=true, lu en direct par export_predictions_public.py)",
   "generated_from": "Supabase.model_registry",
-  "generated_at": "2026-11-30T13:32:23.292803+00:00",
+  "generated_at": "2026-12-01T09:59:21.210563+00:00",
   "public_filtered": true,
-  "model_count": 384,
+  "model_count": 395,
   "models": [
     {
       "model_key": "recette-generique-v1-1-liga",
@@ -643,6 +643,30 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-bolivie-primera-division",
+      "competition_key": "bolivie-primera-division",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-11-30T19:07:01.770689+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Primera División (Bolivie) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-botola-2",
+      "competition_key": "botola-2",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-11-30T23:13:06.880663+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Botola 2 (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-botola-pro",
       "competition_key": "botola-pro",
       "status": "challenger",
@@ -836,6 +860,30 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — 2. Bundesliga (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-campeonato-de-portugal-prio-group-a",
+      "competition_key": "campeonato-de-portugal-prio-group-a",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-11-30T18:05:20.941052+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Campeonato de Portugal Prio - Group A (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-campeonato-de-portugal-prio-group-d",
+      "competition_key": "campeonato-de-portugal-prio-group-d",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-11-30T22:15:23.029332+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Campeonato de Portugal Prio - Group D (champion)",
       "key_role": "autonome"
     },
     {
@@ -1720,6 +1768,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-fkf-premier-league",
+      "competition_key": "fkf-premier-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-11-30T18:05:20.941052+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — FKF Premier League (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-fnl",
       "competition_key": "fnl",
       "status": "champion",
@@ -2322,6 +2382,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-liban-premier-league",
+      "competition_key": "liban-premier-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-11-30T18:05:20.941052+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Premier League (Liban) (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-liga-de-expansion-mx",
       "competition_key": "liga-de-expansion-mx",
       "status": "challenger",
@@ -2391,6 +2463,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Liga MX (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-liga-mx-femenil",
+      "competition_key": "liga-mx-femenil",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-11-30T21:11:06.588242+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Liga MX Femenil (champion)",
       "key_role": "autonome"
     },
     {
@@ -2669,6 +2753,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Meistriliiga (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-moldavie-super-liga",
+      "competition_key": "moldavie-super-liga",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-11-30T21:11:06.588242+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Super Liga (Moldavie) (champion)",
       "key_role": "autonome"
     },
     {
@@ -2993,6 +3089,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Premier League (Pays de Galles) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-perou-primera-division",
+      "competition_key": "perou-primera-division",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-11-30T18:05:20.941052+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Primera División (Pérou) (champion)",
       "key_role": "autonome"
     },
     {
@@ -3408,6 +3516,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-segunda-division-rfef-group-1",
+      "competition_key": "segunda-division-rfef-group-1",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-11-30T20:15:47.092561+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Segunda División RFEF - Group 1 (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-segunda-division-rfef-group-2",
       "competition_key": "segunda-division-rfef-group-2",
       "status": "champion",
@@ -3417,6 +3537,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Segunda División RFEF - Group 2 (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-segunda-division-rfef-group-3",
+      "competition_key": "segunda-division-rfef-group-3",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-11-30T20:15:47.092561+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Segunda División RFEF - Group 3 (champion)",
       "key_role": "autonome"
     },
     {
