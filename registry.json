@@ -2,9 +2,9 @@
   "_avertissement": "MIROIR PUBLIC généré automatiquement depuis Supabase (table model_registry). La production NE lit JAMAIS ce fichier : export_predictions_public.py interroge Supabase en direct (is_champion=true) à chaque exécution. Ce fichier est publié pour la transparence du lecteur. Régénérer : python3 generer_registry_public.py. key_role : 'historique' (préfixe -wc-, sous lequel vivent les prédictions) et 'canonique' (préfixe -intl-, identité post-renommage du 24/07/2026) sont des PAIRES appariées via la table models — les deux sont porteuses, aucune n'est un doublon supprimable ; 'autonome' = pas concerné par le renommage (clubs, PL). VERSION PUBLIQUE : champs label/notes retirés (aucun détail de paramétrage ni d'ablation exposé) ; champs descriptifs génériques famille, type, date_gel, description (gabarit fixe, sans paramètre ni résultat).",
   "source_of_truth": "Supabase.model_registry (is_champion=true, lu en direct par export_predictions_public.py)",
   "generated_from": "Supabase.model_registry",
-  "generated_at": "2026-12-01T09:59:21.210563+00:00",
+  "generated_at": "2026-12-09T05:53:14.472522+00:00",
   "public_filtered": true,
-  "model_count": 395,
+  "model_count": 401,
   "models": [
     {
       "model_key": "recette-generique-v1-1-liga",
@@ -604,6 +604,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Regionalliga - West (Autriche) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-bahrein-premier-league",
+      "competition_key": "bahrein-premier-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-08T23:00:36.494271+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Premier League (Bahreïn) (champion)",
       "key_role": "autonome"
     },
     {
@@ -1648,6 +1660,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-ethiopie-premier-league",
+      "competition_key": "ethiopie-premier-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-08T23:00:36.494271+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Premier League (Éthiopie) (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-ettan-norra",
       "competition_key": "ettan-norra",
       "status": "challenger",
@@ -1873,6 +1897,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Liga Nacional (Guatemala) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-i-league",
+      "competition_key": "i-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-08T23:00:36.494271+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — I-League (champion)",
       "key_role": "autonome"
     },
     {
@@ -3044,6 +3080,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-oberliga-bayern-nord",
+      "competition_key": "oberliga-bayern-nord",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-08T22:13:56.946732+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Oberliga - Bayern Nord (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-oberliga-hamburg",
       "competition_key": "oberliga-hamburg",
       "status": "champion",
@@ -3372,6 +3420,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-professional-development-league",
+      "competition_key": "professional-development-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-08T22:13:56.946732+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Professional Development League (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-prva-liga",
       "competition_key": "prva-liga",
       "status": "champion",
@@ -3489,6 +3549,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Premier League (Russie) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-second-nl",
+      "competition_key": "second-nl",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-08T22:13:56.946732+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Second NL (champion)",
       "key_role": "autonome"
     },
     {
