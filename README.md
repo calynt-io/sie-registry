@@ -12,6 +12,7 @@ Depot public de transparence et d'antériorité du Sports Intelligence Engine (C
   - Elo
   - Elo + Poisson sélections
   - Poisson coupes
+  - Poisson coupes indicatif
   - Poisson-MLE club
   - Poisson-MLE générique
   - Projection de classement

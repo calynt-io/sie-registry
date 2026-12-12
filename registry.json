@@ -2,9 +2,9 @@
   "_avertissement": "MIROIR PUBLIC généré automatiquement depuis Supabase (table model_registry). La production NE lit JAMAIS ce fichier : export_predictions_public.py interroge Supabase en direct (is_champion=true) à chaque exécution. Ce fichier est publié pour la transparence du lecteur. Régénérer : python3 generer_registry_public.py. key_role : 'historique' (préfixe -wc-, sous lequel vivent les prédictions) et 'canonique' (préfixe -intl-, identité post-renommage du 24/07/2026) sont des PAIRES appariées via la table models — les deux sont porteuses, aucune n'est un doublon supprimable ; 'autonome' = pas concerné par le renommage (clubs, PL). VERSION PUBLIQUE : champs label/notes retirés (aucun détail de paramétrage ni d'ablation exposé) ; champs descriptifs génériques famille, type, date_gel, description (gabarit fixe, sans paramètre ni résultat).",
   "source_of_truth": "Supabase.model_registry (is_champion=true, lu en direct par export_predictions_public.py)",
   "generated_from": "Supabase.model_registry",
-  "generated_at": "2026-12-09T05:53:14.472522+00:00",
+  "generated_at": "2026-12-12T11:13:06.730949+00:00",
   "public_filtered": true,
-  "model_count": 401,
+  "model_count": 493,
   "models": [
     {
       "model_key": "recette-generique-v1-1-liga",
@@ -67,6 +67,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-1a-divisao-women",
+      "competition_key": "1a-divisao-women",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T06:42:36.495351+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — 1a Divisão - Women (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-1a-divisio",
       "competition_key": "1a-divisio",
       "status": "champion",
@@ -76,6 +88,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — 1a Divisió (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-1st-league-fbih",
+      "competition_key": "1st-league-fbih",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-12T08:40:59.915491+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — 1st League - FBiH (champion)",
       "key_role": "autonome"
     },
     {
@@ -151,6 +175,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-3-division",
+      "competition_key": "3-division",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T18:21:00.172239+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — 3. Division (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-3-lig-group-1",
       "competition_key": "3-lig-group-1",
       "status": "challenger",
@@ -196,6 +232,30 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — 3. Liga (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-3-liga-cfl-a",
+      "competition_key": "3-liga-cfl-a",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T18:14:56.327367+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — 3. liga - CFL A (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-3-liga-cfl-b",
+      "competition_key": "3-liga-cfl-b",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T18:21:00.172239+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — 3. liga - CFL B (champion)",
       "key_role": "autonome"
     },
     {
@@ -271,6 +331,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-afc-champions-league-two",
+      "competition_key": "afc-champions-league-two",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T06:29:54.618447+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — AFC Champions League Two (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "selections-elo-poisson-v1-africa-cup-of-nations-qualification",
       "competition_key": "africa-cup-of-nations-qualification",
       "status": "champion",
@@ -304,6 +376,18 @@
       "famille": "Poisson-MLE générique",
       "type": "challenger",
       "description": "Poisson-MLE générique — 1st Division (Afrique du Sud) (challenger)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-afrique-du-sud-league-cup",
+      "competition_key": "afrique-du-sud-league-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:36:16.230485+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — League Cup (Afrique du Sud) (champion)",
       "key_role": "autonome"
     },
     {
@@ -427,6 +511,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-angleterre-fa-trophy",
+      "competition_key": "angleterre-fa-trophy",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:33:28.474342+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — FA Trophy (Angleterre) (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "poisson-mle-coupes-v1-angleterre-league-cup",
       "competition_key": "angleterre-league-cup",
       "status": "champion",
@@ -547,6 +643,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-asean-club-championship",
+      "competition_key": "asean-club-championship",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T06:29:54.618447+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — ASEAN Club Championship (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-autriche-2-liga",
       "competition_key": "autriche-2-liga",
       "status": "champion",
@@ -619,6 +727,30 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-bangladesh-federation-cup",
+      "competition_key": "bangladesh-federation-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:33:28.474342+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Federation Cup (Bangladesh) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-bangladesh-premier-league",
+      "competition_key": "bangladesh-premier-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T18:15:41.566094+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Premier League (Bangladesh) (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-bielorussie-1-division",
       "competition_key": "bielorussie-1-division",
       "status": "challenger",
@@ -652,6 +784,30 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Premier League (Biélorussie) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-birinci-dasta",
+      "competition_key": "birinci-dasta",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T06:31:34.258299+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Birinci Dasta (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-birmanie-national-league",
+      "competition_key": "birmanie-national-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:49:29.05032+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — National League (Birmanie) (champion)",
       "key_role": "autonome"
     },
     {
@@ -765,6 +921,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-bulgarie-cup",
+      "competition_key": "bulgarie-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:34:55.744979+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Cup (Bulgarie) (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-bulgarie-first-league",
       "competition_key": "bulgarie-first-league",
       "status": "challenger",
@@ -875,6 +1043,30 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-caf-champions-league",
+      "competition_key": "caf-champions-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:33:28.474342+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — CAF Champions League (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-caf-confederation-cup",
+      "competition_key": "caf-confederation-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:33:28.474342+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — CAF Confederation Cup (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-campeonato-de-portugal-prio-group-a",
       "competition_key": "campeonato-de-portugal-prio-group-a",
       "status": "champion",
@@ -884,6 +1076,30 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Campeonato de Portugal Prio - Group A (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-campeonato-de-portugal-prio-group-b",
+      "competition_key": "campeonato-de-portugal-prio-group-b",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T18:15:41.566094+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Campeonato de Portugal Prio - Group B (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-campeonato-de-portugal-prio-group-c",
+      "competition_key": "campeonato-de-portugal-prio-group-c",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T20:50:18.015498+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Campeonato de Portugal Prio - Group C (champion)",
       "key_role": "autonome"
     },
     {
@@ -920,6 +1136,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Campionato (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-canadian-premier-league",
+      "competition_key": "canadian-premier-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T18:21:00.172239+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Canadian Premier League (champion)",
       "key_role": "autonome"
     },
     {
@@ -1106,6 +1334,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-chypre-cup",
+      "competition_key": "chypre-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:36:16.230485+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Cup (Chypre) (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-colombie-primera-a",
       "competition_key": "colombie-primera-a",
       "status": "champion",
@@ -1154,6 +1394,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-copa-del-rey",
+      "competition_key": "copa-del-rey",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:33:28.474342+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Copa del Rey (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "poisson-mle-coupes-v1-copa-do-brasil",
       "competition_key": "copa-do-brasil",
       "status": "champion",
@@ -1175,6 +1427,30 @@
       "famille": "Poisson coupes",
       "type": "champion",
       "description": "Poisson coupes — Coppa Italia (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-coppa-italia-serie-c",
+      "competition_key": "coppa-italia-serie-c",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T06:29:54.618447+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Coppa Italia Serie C (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-coppa-titano",
+      "competition_key": "coppa-titano",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:36:16.230485+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Coppa Titano (champion)",
       "key_role": "autonome"
     },
     {
@@ -1250,6 +1526,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-damallsvenskan",
+      "competition_key": "damallsvenskan",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T18:21:00.172239+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Damallsvenskan (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-danemark-1-division",
       "competition_key": "danemark-1-division",
       "status": "challenger",
@@ -1295,6 +1583,42 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Superliga (Danemark) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-david-kipiani-cup",
+      "competition_key": "david-kipiani-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:36:16.230485+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — David Kipiani Cup (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-dbu-pokalen",
+      "competition_key": "dbu-pokalen",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:34:55.744979+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — DBU Pokalen (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-derde-divisie",
+      "competition_key": "derde-divisie",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T06:59:36.565712+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Derde Divisie (champion)",
       "key_role": "autonome"
     },
     {
@@ -1379,6 +1703,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Championship (Écosse) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-ecosse-league-cup",
+      "competition_key": "ecosse-league-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:36:16.230485+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — League Cup (Écosse) (champion)",
       "key_role": "autonome"
     },
     {
@@ -1502,6 +1838,30 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-v1-efl-trophy",
+      "competition_key": "efl-trophy",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T09:19:19.524822+00:00",
+      "famille": "Poisson coupes",
+      "type": "champion",
+      "description": "Poisson coupes — EFL Trophy (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-egypte-premier-league",
+      "competition_key": "egypte-premier-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T17:11:59.441809+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Premier League (Égypte) (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-ekstraklasa",
       "competition_key": "ekstraklasa",
       "status": "challenger",
@@ -1571,6 +1931,42 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Eliteserien (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-emirats-arabes-unis-league-cup",
+      "competition_key": "emirats-arabes-unis-league-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:34:55.744979+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — League Cup (Émirats arabes unis) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-emirats-arabes-unis-pro-league",
+      "competition_key": "emirats-arabes-unis-pro-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-12T10:41:58.278482+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Pro League (Émirats arabes unis) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-emperor-cup",
+      "competition_key": "emperor-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T06:29:54.618447+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Emperor Cup (champion)",
       "key_role": "autonome"
     },
     {
@@ -1720,6 +2116,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-fa-womens-cup",
+      "competition_key": "fa-womens-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:33:28.474342+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — FA Women's Cup (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-fa-wsl",
       "competition_key": "fa-wsl",
       "status": "challenger",
@@ -1765,6 +2173,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Feminine Division 1 (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-first-amateur-division",
+      "competition_key": "first-amateur-division",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T16:39:16.761876+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — First Amateur Division (champion)",
       "key_role": "autonome"
     },
     {
@@ -1828,6 +2248,30 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-football-league-highland-league",
+      "competition_key": "football-league-highland-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:49:29.05032+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Football League - Highland League (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-football-league-lowland-league",
+      "competition_key": "football-league-lowland-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T19:12:55.216264+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Football League - Lowland League (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-frauen-bundesliga",
       "competition_key": "frauen-bundesliga",
       "status": "challenger",
@@ -1852,6 +2296,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-gamma-ethniki-group-3",
+      "competition_key": "gamma-ethniki-group-3",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T22:30:50.57308+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Gamma Ethniki - Group 3 (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-ghana-premier-league",
       "competition_key": "ghana-premier-league",
       "status": "champion",
@@ -1864,6 +2320,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-gibraltar-premier-division",
+      "competition_key": "gibraltar-premier-division",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T10:08:04.552488+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Premier Division (Gibraltar) (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-girabola",
       "competition_key": "girabola",
       "status": "champion",
@@ -1873,6 +2341,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Girabola (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-grece-cup",
+      "competition_key": "grece-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:36:16.230485+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Cup (Grèce) (champion)",
       "key_role": "autonome"
     },
     {
@@ -1897,6 +2377,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Liga Nacional (Guatemala) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-honduras-liga-nacional",
+      "competition_key": "honduras-liga-nacional",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T08:06:36.067491+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Liga Nacional (Honduras) (champion)",
       "key_role": "autonome"
     },
     {
@@ -1960,6 +2452,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-iii-liga-group-3",
+      "competition_key": "iii-liga-group-3",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T18:24:34.108711+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — III Liga - Group 3 (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-iii-liga-group-4",
       "competition_key": "iii-liga-group-4",
       "status": "champion",
@@ -1969,6 +2473,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — III Liga - Group 4 (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-indian-super-league",
+      "competition_key": "indian-super-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T09:29:46.019403+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Indian Super League (champion)",
       "key_role": "autonome"
     },
     {
@@ -2005,6 +2521,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Championship (Irlande du Nord) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-irlande-du-nord-league-cup",
+      "competition_key": "irlande-du-nord-league-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:34:55.744979+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — League Cup (Irlande du Nord) (champion)",
       "key_role": "autonome"
     },
     {
@@ -2164,6 +2692,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-jordanie-cup",
+      "competition_key": "jordanie-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:36:16.230485+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Cup (Jordanie) (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-jupiler-pro-league",
       "competition_key": "jupiler-pro-league",
       "status": "challenger",
@@ -2296,6 +2836,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-knvb-beker",
+      "competition_key": "knvb-beker",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:34:55.744979+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — KNVB Beker (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-kosovo-superliga",
       "competition_key": "kosovo-superliga",
       "status": "champion",
@@ -2305,6 +2857,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Superliga (Kosovo) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-koweit-emir-cup",
+      "competition_key": "koweit-emir-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:36:16.230485+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Emir Cup (Koweït) (champion)",
       "key_role": "autonome"
     },
     {
@@ -2329,6 +2893,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Premier League (Koweït) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-kvindeliga",
+      "competition_key": "kvindeliga",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T17:09:28.939271+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Kvindeliga (champion)",
       "key_role": "autonome"
     },
     {
@@ -2367,6 +2943,18 @@
       "famille": "Poisson-MLE générique",
       "type": "challenger",
       "description": "Poisson-MLE générique — Primera Division (challenger)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-league",
+      "competition_key": "league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:49:29.05032+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — League (champion)",
       "key_role": "autonome"
     },
     {
@@ -2427,6 +3015,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Premier League (Liban) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-liga-alef",
+      "competition_key": "liga-alef",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T19:12:55.216264+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Liga Alef (champion)",
       "key_role": "autonome"
     },
     {
@@ -2684,6 +3284,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-luxembourg-cup",
+      "competition_key": "luxembourg-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:34:55.744979+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Cup (Luxembourg) (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-macedoine-du-nord-first-league",
       "competition_key": "macedoine-du-nord-first-league",
       "status": "champion",
@@ -2741,6 +3353,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Super League (Malaisie) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-malawi-super-league",
+      "competition_key": "malawi-super-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T08:06:36.067491+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Super League (Malawi) (champion)",
       "key_role": "autonome"
     },
     {
@@ -2924,6 +3548,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-national-soccer-league",
+      "competition_key": "national-soccer-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T21:14:44.274712+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — National Soccer League (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-nb-i",
       "competition_key": "nb-i",
       "status": "challenger",
@@ -3092,6 +3728,30 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-oberliga-bayern-sud",
+      "competition_key": "oberliga-bayern-sud",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T18:24:34.108711+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Oberliga - Bayern Süd (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-oberliga-bremen",
+      "competition_key": "oberliga-bremen",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:49:29.05032+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Oberliga - Bremen (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-oberliga-hamburg",
       "competition_key": "oberliga-hamburg",
       "status": "champion",
@@ -3101,6 +3761,66 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Oberliga - Hamburg (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-oberliga-mittelrhein",
+      "competition_key": "oberliga-mittelrhein",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T16:46:15.376327+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Oberliga - Mittelrhein (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-oberliga-niederrhein",
+      "competition_key": "oberliga-niederrhein",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T17:13:47.631966+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Oberliga - Niederrhein (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-oberliga-niedersachsen",
+      "competition_key": "oberliga-niedersachsen",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:49:29.05032+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Oberliga - Niedersachsen (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-oberliga-nordost-sud",
+      "competition_key": "oberliga-nordost-sud",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T06:36:56.928171+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Oberliga - Nordost-Süd (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-oberliga-westfalen",
+      "competition_key": "oberliga-westfalen",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T09:21:25.275488+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Oberliga - Westfalen (champion)",
       "key_role": "autonome"
     },
     {
@@ -3176,6 +3896,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-persha-liga",
+      "competition_key": "persha-liga",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T06:34:16.043073+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Persha Liga (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-persian-gulf-pro-league",
       "competition_key": "persian-gulf-pro-league",
       "status": "challenger",
@@ -3197,6 +3929,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Persian Gulf Pro League (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-portugal-liga-3",
+      "competition_key": "portugal-liga-3",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:04:16.814489+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Liga 3 (Portugal) (champion)",
       "key_role": "autonome"
     },
     {
@@ -3259,6 +4003,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Premier Soccer League (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-premiere-division",
+      "competition_key": "premiere-division",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T21:59:23.538654+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Première Division (champion)",
       "key_role": "autonome"
     },
     {
@@ -3444,6 +4200,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-qsl-cup",
+      "competition_key": "qsl-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:33:28.474342+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — QSL Cup (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-regionalliga-bayern",
       "competition_key": "regionalliga-bayern",
       "status": "champion",
@@ -3453,6 +4221,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Regionalliga - Bayern (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-regionalliga-nord",
+      "competition_key": "regionalliga-nord",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T16:49:43.695571+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Regionalliga - Nord (champion)",
       "key_role": "autonome"
     },
     {
@@ -3624,6 +4404,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-segunda-division-rfef-group-4",
+      "competition_key": "segunda-division-rfef-group-4",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T13:56:46.796487+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Segunda División RFEF - Group 4 (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-segunda-division-rfef-group-5",
       "competition_key": "segunda-division-rfef-group-5",
       "status": "champion",
@@ -3633,6 +4425,30 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Segunda División RFEF - Group 5 (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-senegal-ligue-1",
+      "competition_key": "senegal-ligue-1",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T21:07:00.049203+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Ligue 1 (Sénégal) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-senior-shield",
+      "competition_key": "senior-shield",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:34:55.744979+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Senior Shield (champion)",
       "key_role": "autonome"
     },
     {
@@ -3782,6 +4598,30 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-serie-d-girone-b",
+      "competition_key": "serie-d-girone-b",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T21:14:44.274712+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Serie D - Girone B (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-serie-d-girone-c",
+      "competition_key": "serie-d-girone-c",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T08:06:36.067491+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Serie D - Girone C (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-serie-d-girone-d",
       "competition_key": "serie-d-girone-d",
       "status": "champion",
@@ -3815,6 +4655,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Serie D - Girone F (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-serie-d-girone-h",
+      "competition_key": "serie-d-girone-h",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T13:56:46.796487+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Serie D - Girone H (champion)",
       "key_role": "autonome"
     },
     {
@@ -3950,6 +4802,42 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-sultan-cup",
+      "competition_key": "sultan-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:34:55.744979+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Sultan Cup (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-super-league-2",
+      "competition_key": "super-league-2",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:04:16.814489+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Super League 2 (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-super-league-women",
+      "competition_key": "super-league-women",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:49:29.05032+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Super League Women (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-super-lig",
       "competition_key": "super-lig",
       "status": "challenger",
@@ -3998,6 +4886,66 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-supreme-division-women",
+      "competition_key": "supreme-division-women",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T18:30:13.568531+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Supreme Division Women (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-syrie-premier-league",
+      "competition_key": "syrie-premier-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T06:38:26.390373+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Premier League (Syrie) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-taca-da-liga",
+      "competition_key": "taca-da-liga",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:36:16.230485+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Taça da Liga (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-taca-de-portugal",
+      "competition_key": "taca-de-portugal",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:34:55.744979+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Taça de Portugal (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-tercera-division-rfef-group-12",
+      "competition_key": "tercera-division-rfef-group-12",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T16:41:08.774677+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Tercera División RFEF - Group 12 (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-tercera-division-rfef-group-14",
       "competition_key": "tercera-division-rfef-group-14",
       "status": "champion",
@@ -4034,6 +4982,18 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "recette-generique-v1-tercera-division-rfef-group-17",
+      "competition_key": "tercera-division-rfef-group-17",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T16:42:52.908138+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Tercera División RFEF - Group 17 (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-tercera-division-rfef-group-18",
       "competition_key": "tercera-division-rfef-group-18",
       "status": "champion",
@@ -4067,6 +5027,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Tercera División RFEF - Group 3 (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-tercera-division-rfef-group-4",
+      "competition_key": "tercera-division-rfef-group-4",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:04:16.814489+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Tercera División RFEF - Group 4 (champion)",
       "key_role": "autonome"
     },
     {
@@ -4154,6 +5126,42 @@
       "key_role": "autonome"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-thailande-fa-cup",
+      "competition_key": "thailande-fa-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:33:28.474342+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — FA Cup (Thaïlande) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-thailande-league-cup",
+      "competition_key": "thailande-league-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:36:16.230485+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — League Cup (Thaïlande) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-trinite-et-tobago-pro-league",
+      "competition_key": "trinite-et-tobago-pro-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T08:06:36.067491+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Pro League (Trinité-et-Tobago) (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-tunisie-ligue-1",
       "competition_key": "tunisie-ligue-1",
       "status": "challenger",
@@ -4223,6 +5231,18 @@
       "famille": "Poisson-MLE générique",
       "type": "challenger",
       "description": "Poisson-MLE générique — Tweede Divisie (challenger)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-uefa-champions-league-women",
+      "competition_key": "uefa-champions-league-women",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:33:28.474342+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — UEFA Champions League Women (champion)",
       "key_role": "autonome"
     },
     {
@@ -4367,6 +5387,66 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Virsliga (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-vleague-1",
+      "competition_key": "vleague-1",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T08:06:36.067491+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — V.League 1 (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-vleague-2",
+      "competition_key": "vleague-2",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-10T18:19:17.525961+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — V.League 2 (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-we-league",
+      "competition_key": "we-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T17:09:28.939271+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — WE League (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-welsh-cup",
+      "competition_key": "welsh-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:34:55.744979+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Welsh Cup (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-womens-championship",
+      "competition_key": "womens-championship",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T06:41:15.738907+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Women's Championship (champion)",
       "key_role": "autonome"
     },
     {
@@ -4868,6 +5948,18 @@
       "canonical_key": "elo-davidson-intl-w24t"
     },
     {
+      "model_key": "poisson-mle-coupes-indicatif-v1-wsl-cup",
+      "competition_key": "wsl-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-11T07:33:28.474342+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — WSL Cup (champion)",
+      "key_role": "autonome"
+    },
+    {
       "model_key": "recette-generique-v1-zambie-super-league",
       "competition_key": "zambie-super-league",
       "status": "champion",
@@ -4877,6 +5969,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Super League (Zambie) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "recette-generique-v1-zimbabwe-premier-soccer-league",
+      "competition_key": "zimbabwe-premier-soccer-league",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-09T18:05:22.334424+00:00",
+      "famille": "Poisson-MLE générique",
+      "type": "champion",
+      "description": "Poisson-MLE générique — Premier Soccer League (Zimbabwe) (champion)",
       "key_role": "autonome"
     }
   ]
