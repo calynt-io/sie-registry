@@ -1,13 +1,13 @@
 # REGISTRY — Sports Intelligence Engine (miroir public)
 
-> ⚠️ **Miroir généré automatiquement depuis Supabase `model_registry` le 2026-12-12T11:13:06.730949+00:00.**
+> ⚠️ **Miroir généré automatiquement depuis Supabase `model_registry` le 2026-12-13T09:09:16.336429+00:00.**
 > La production **ne lit jamais ce fichier** — `export_predictions_public.py`
 > interroge la table Supabase **en direct** (`is_champion = true`). Ce document
 > est publié pour la **transparence du lecteur**, régénéré par `generer_registry_public.py`.
 >
 > 🔒 **Version publique** : les champs `label`/`notes` (détail de paramétrage, ablations) sont volontairement retirés.
 
-**Total : 493 modèles enregistrés** — 345 champion(s) désigné(s), 148 challenger(s).
+**Total : 500 modèles enregistrés** — 352 champion(s) désigné(s), 148 challenger(s).
 
 > ℹ️ **Renommage CdM→International (24/07/2026).** 19 clés `historique` (préfixe `-wc-`, sous lesquelles vivent les prédictions en base) sont appariées 1-pour-1 à 19 clés `canonique` (préfixe `-intl-`, identité post-renommage) via la table `models`. **Les deux sont porteuses** — aucune n'est un doublon supprimable. `autonome` = hors renommage (clubs, PL).
 
@@ -412,6 +412,12 @@
 | `recette-generique-v1-bundesliga-2` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-bundesliga-2` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## c-league (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-c-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## caf-champions-league (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -587,6 +593,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-costa-rica-primera-division` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-costa-rica-primera-division` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## cote-divoire-ligue-1 (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-cote-divoire-ligue-1` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## croatie-hnl (2)
 
@@ -876,6 +888,12 @@
 | `recette-generique-v1-frauen-bundesliga` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-frauen-bundesliga` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## gamma-ethniki-group-2 (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-gamma-ethniki-group-2` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## gamma-ethniki-group-3 (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -948,6 +966,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-iii-liga-group-1` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## iii-liga-group-2 (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-iii-liga-group-2` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## iii-liga-group-3 (1)
 
@@ -1090,6 +1114,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-kazakhstan-premier-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## kenya-super-league (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-kenya-super-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## knvb-beker (1)
 
@@ -1296,6 +1326,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-malte-premier-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## mauritanie-premier-league (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-mauritanie-premier-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## meistaradeildin (1)
 
@@ -1551,6 +1587,12 @@
 | `poisson-mle-club-pl` | Poisson-MLE club | champion | 2026-08-03 | autonome |  | champion | ✅ |  | `c2b71a4012c6…` |
 | `projection-classement-forme-v1-premier-league` | Projection de classement | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-premier-league` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
+
+## premier-league-2-division-one (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-premier-league-2-division-one` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## premier-soccer-league (1)
 
