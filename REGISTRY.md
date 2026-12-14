@@ -1,13 +1,13 @@
 # REGISTRY — Sports Intelligence Engine (miroir public)
 
-> ⚠️ **Miroir généré automatiquement depuis Supabase `model_registry` le 2026-12-13T09:09:16.336429+00:00.**
+> ⚠️ **Miroir généré automatiquement depuis Supabase `model_registry` le 2026-12-14T09:33:20.745292+00:00.**
 > La production **ne lit jamais ce fichier** — `export_predictions_public.py`
 > interroge la table Supabase **en direct** (`is_champion = true`). Ce document
 > est publié pour la **transparence du lecteur**, régénéré par `generer_registry_public.py`.
 >
 > 🔒 **Version publique** : les champs `label`/`notes` (détail de paramétrage, ablations) sont volontairement retirés.
 
-**Total : 500 modèles enregistrés** — 352 champion(s) désigné(s), 148 challenger(s).
+**Total : 504 modèles enregistrés** — 356 champion(s) désigné(s), 148 challenger(s).
 
 > ℹ️ **Renommage CdM→International (24/07/2026).** 19 clés `historique` (préfixe `-wc-`, sous lesquelles vivent les prédictions en base) sont appariées 1-pour-1 à 19 clés `canonique` (préfixe `-intl-`, identité post-renommage) via la table `models`. **Les deux sont porteuses** — aucune n'est un doublon supprimable. `autonome` = hors renommage (clubs, PL).
 
@@ -732,6 +732,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-egypte-premier-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## egypte-second-league (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-egypte-second-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## ekstraklasa (2)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -1204,6 +1210,24 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-liga-ii` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## liga-iii-serie-3 (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-liga-iii-serie-3` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## liga-iii-serie-4 (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-liga-iii-serie-4` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## liga-iii-serie-6 (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-liga-iii-serie-6` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## liga-leumit (1)
 
