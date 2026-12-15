@@ -1,13 +1,13 @@
 # REGISTRY — Sports Intelligence Engine (miroir public)
 
-> ⚠️ **Miroir généré automatiquement depuis Supabase `model_registry` le 2026-12-14T09:33:20.745292+00:00.**
+> ⚠️ **Miroir généré automatiquement depuis Supabase `model_registry` le 2026-12-15T15:28:36.558413+00:00.**
 > La production **ne lit jamais ce fichier** — `export_predictions_public.py`
 > interroge la table Supabase **en direct** (`is_champion = true`). Ce document
 > est publié pour la **transparence du lecteur**, régénéré par `generer_registry_public.py`.
 >
 > 🔒 **Version publique** : les champs `label`/`notes` (détail de paramétrage, ablations) sont volontairement retirés.
 
-**Total : 504 modèles enregistrés** — 356 champion(s) désigné(s), 148 challenger(s).
+**Total : 548 modèles enregistrés** — 400 champion(s) désigné(s), 148 challenger(s).
 
 > ℹ️ **Renommage CdM→International (24/07/2026).** 19 clés `historique` (préfixe `-wc-`, sous lesquelles vivent les prédictions en base) sont appariées 1-pour-1 à 19 clés `canonique` (préfixe `-intl-`, identité post-renommage) via la table `models`. **Les deux sont porteuses** — aucune n'est un doublon supprimable. `autonome` = hors renommage (clubs, PL).
 
@@ -172,6 +172,12 @@
 | `recette-generique-v1-afrique-du-sud-1st-division` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 | `recette-generique-v2-c1-afrique-du-sud-1st-division` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 
+## afrique-du-sud-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-afrique-du-sud-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## afrique-du-sud-league-cup (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -183,6 +189,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-albanie-1st-division` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## albanie-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-albanie-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## albanie-superliga (2)
 
@@ -293,6 +305,12 @@
 | `recette-generique-v1-autriche-bundesliga` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-autriche-bundesliga` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## autriche-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-autriche-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## autriche-regionalliga-west (2)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -317,6 +335,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-bangladesh-premier-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## belgique-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-belgique-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## bielorussie-1-division (2)
 
@@ -348,6 +372,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-bolivie-primera-division` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## bosnie-herzegovine-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-bosnie-herzegovine-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## botola-2 (1)
 
@@ -467,6 +497,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-canadian-premier-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## challenge-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-challenge-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## challenger-pro-league (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -499,12 +535,24 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-chili-primera-division` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## chine-fa-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-chine-fa-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## chine-league-one (2)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-chine-league-one` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-chine-league-one` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## chine-league-two (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-chine-league-two` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## chine-super-league (2)
 
@@ -545,6 +593,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-colombie-primera-b` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## concacaf-champions-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-concacaf-champions-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## concacaf-nations-league (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -556,6 +610,24 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `poisson-mle-coupes-v1-conference-league` | Poisson coupes | champion |  | autonome |  | champion | ✅ |  |  |
+
+## copa-argentina (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-copa-argentina` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
+## copa-chile (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-copa-chile` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
+## copa-colombia (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-copa-colombia` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## copa-del-rey (1)
 
@@ -569,6 +641,24 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `poisson-mle-coupes-v1-copa-do-brasil` | Poisson coupes | champion |  | autonome |  | champion | ✅ |  |  |
 
+## copa-do-nordeste (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-copa-do-nordeste` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
+## copa-libertadores (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-copa-libertadores` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
+## copa-sudamericana (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-copa-sudamericana` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## coppa-italia (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -581,11 +671,23 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `poisson-mle-coupes-indicatif-v1-coppa-italia-serie-c` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
+## coppa-italia-serie-d (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-coppa-italia-serie-d` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## coppa-titano (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `poisson-mle-coupes-indicatif-v1-coppa-titano` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
+## coree-du-sud-fa-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-coree-du-sud-fa-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## costa-rica-primera-division (2)
 
@@ -600,12 +702,30 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-cote-divoire-ligue-1` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## coupe-nationale (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-coupe-nationale` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
+## croatie-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-croatie-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## croatie-hnl (2)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-croatie-hnl` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-croatie-hnl` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## cupa-romaniei (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-cupa-romaniei` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## czech-liga (2)
 
@@ -652,6 +772,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-derde-divisie` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## dfb-pokal (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-dfb-pokal` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## division-intermedia (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -683,6 +809,12 @@
 | `projection-classement-recette-v1-ecosse-championship` | Projection de classement | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v1-ecosse-championship` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-ecosse-championship` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## ecosse-fa-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-ecosse-fa-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## ecosse-league-cup (1)
 
@@ -1035,6 +1167,18 @@
 | `recette-generique-v1-irlande-premier-division` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-irlande-premier-division` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## islande-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-islande-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
+## islande-league-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-islande-league-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## j1-league (3)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -1115,6 +1259,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-kakkonen-lohko-c` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## kazakhstan-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-kazakhstan-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## kazakhstan-premier-league (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -1185,6 +1335,12 @@
 | `projection-classement-recette-v1-league-two` | Projection de classement | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v1-league-two` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-league-two` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## lettonie-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-lettonie-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## liban-premier-league (1)
 
@@ -1302,6 +1458,18 @@
 | `recette-generique-v1-ligue-2` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-ligue-2` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## ligue-3 (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-ligue-3` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## lituanie-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-lituanie-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## luxembourg-cup (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -1319,6 +1487,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-macedoine-du-nord-second-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## magyar-kupa (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-magyar-kupa` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## major-league-soccer (2)
 
@@ -1405,6 +1579,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-national-2-group-c` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## national-3-group-b (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-national-3-group-b` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## national-division (2)
 
@@ -1523,6 +1703,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-oberliga-hamburg` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## oberliga-hessen (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-oberliga-hessen` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## oberliga-mittelrhein (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -1596,6 +1782,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-persian-gulf-pro-league` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-persian-gulf-pro-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## pologne-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-pologne-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## portugal-liga-3 (1)
 
@@ -1747,6 +1939,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-roumanie-liga-i` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## russie-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-russie-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## russie-first-league (2)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -1760,6 +1958,18 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-russie-premier-league` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-russie-premier-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## santosh-trophy (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-santosh-trophy` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
+## schweizer-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-schweizer-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## second-nl (1)
 
@@ -1927,6 +2137,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-slovaquie-2-liga` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## slovaquie-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-slovaquie-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## slovaquie-super-liga (2)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -1934,11 +2150,23 @@
 | `recette-generique-v1-slovaquie-super-liga` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-slovaquie-super-liga` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## slovenie-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-slovenie-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## stars-league (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-stars-league` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## state-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-state-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## suisse-challenge-league (2)
 
@@ -1960,6 +2188,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `poisson-mle-coupes-indicatif-v1-sultan-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
+## suomen-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-suomen-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## super-league-2 (1)
 
@@ -2010,6 +2244,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `poisson-mle-coupes-indicatif-v1-taca-de-portugal` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
+## tchequie-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-tchequie-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## tercera-division-rfef-group-12 (1)
 
@@ -2133,6 +2373,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-tunisie-ligue-2` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
+## turkiye-kupas (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-turkiye-kupas` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## turquie-1-lig (1)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -2158,6 +2404,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `selections-elo-poisson-v1-uefa-nations-league` | Elo + Poisson sélections | champion |  | autonome |  | champion | ✅ |  |  |
 
+## ukraine-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-ukraine-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
 ## ukraine-premier-league (2)
 
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
@@ -2178,6 +2430,12 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `recette-generique-v1-urvalsdeild` | Poisson-MLE générique | challenger |  | autonome |  | challenger |  |  |  |
 | `recette-generique-v2-c1-urvalsdeild` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
+
+## us-open-cup (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `poisson-mle-coupes-indicatif-v1-us-open-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## usl-league-one (1)
 
@@ -2227,6 +2485,12 @@
 | model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
 |---|---|---|---|---|---|---|---|---|---|
 | `poisson-mle-coupes-indicatif-v1-welsh-cup` | Poisson coupes indicatif | champion |  | autonome |  | champion | ✅ |  |  |
+
+## western-australia-npl (1)
+
+| model_key | famille | type | date de gel | rôle clé | paire | statut | champion | marché | hash |
+|---|---|---|---|---|---|---|---|---|---|
+| `recette-generique-v1-western-australia-npl` | Poisson-MLE générique | champion |  | autonome |  | champion | ✅ |  |  |
 
 ## womens-championship (1)
 
