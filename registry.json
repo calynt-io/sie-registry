@@ -2,9 +2,9 @@
   "_avertissement": "MIROIR PUBLIC généré automatiquement depuis Supabase (table model_registry). La production NE lit JAMAIS ce fichier : export_predictions_public.py interroge Supabase en direct (is_champion=true) à chaque exécution. Ce fichier est publié pour la transparence du lecteur. Régénérer : python3 generer_registry_public.py. key_role : 'historique' (préfixe -wc-, sous lequel vivent les prédictions) et 'canonique' (préfixe -intl-, identité post-renommage du 24/07/2026) sont des PAIRES appariées via la table models — les deux sont porteuses, aucune n'est un doublon supprimable ; 'autonome' = pas concerné par le renommage (clubs, PL). VERSION PUBLIQUE : champs label/notes retirés (aucun détail de paramétrage ni d'ablation exposé) ; champs descriptifs génériques famille, type, date_gel, description (gabarit fixe, sans paramètre ni résultat).",
   "source_of_truth": "Supabase.model_registry (is_champion=true, lu en direct par export_predictions_public.py)",
   "generated_from": "Supabase.model_registry",
-  "generated_at": "2026-12-22T02:43:10.776860+00:00",
+  "generated_at": "2026-12-24T01:31:06.629578+00:00",
   "public_filtered": true,
-  "model_count": 549,
+  "model_count": 550,
   "models": [
     {
       "model_key": "recette-generique-v1-1-liga",
@@ -628,6 +628,18 @@
       "famille": "Poisson-MLE générique",
       "type": "champion",
       "description": "Poisson-MLE générique — Pro League (Arabie saoudite) (champion)",
+      "key_role": "autonome"
+    },
+    {
+      "model_key": "poisson-mle-coupes-indicatif-v1-arabie-saoudite-super-cup",
+      "competition_key": "arabie-saoudite-super-cup",
+      "status": "champion",
+      "is_champion": true,
+      "market": null,
+      "registered_at": "2026-12-23T13:33:05.774126+00:00",
+      "famille": "Poisson coupes indicatif",
+      "type": "champion",
+      "description": "Poisson coupes indicatif — Super Cup (Arabie saoudite) (champion)",
       "key_role": "autonome"
     },
     {
